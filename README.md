@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Harri 👋
 
-<!--
-**harri-ayamba/harri-ayamba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cybersecurity & Mathematical Cryptology Student
 
-Here are some ideas to get you started:
+I'm an undergraduate student at the **University of Bamenda, Cameroon**, interested in understanding, building, and securing technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My journey started with software development, where I developed an interest in programming and building applications. Today, I'm pursuing Cybersecurity and Mathematical Cryptology, with a growing focus on securing the technologies we build.
+
+### 🎯 Career Direction
+- Cloud Security
+- Application Security
+- Secure Software Engineering
+- Cryptography
+
+### 💻 Technologies & Tools
+- **Programming:** C, HTML, CSS, JavaScript
+- **Operating Systems:** Linux, Kali Linux
+- **Networking:** Computer Networking
+
+### 📚 Currently Learning
+- C Programming
+- Computer Networking
+- Linux and Operating Systems
+- Cybersecurity Fundamentals
+- Mathematical Cryptology
+
+### 🔗 Connect With Me
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/esuopi-harri-noel-ayamba-aa5b0139a/)
+
+---
+
+**Learn · Secure · Innovate.**
